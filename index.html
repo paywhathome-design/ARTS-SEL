@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEL 情緒教育融入藝術教學引導語句指南｜新北市國民教育輔導團-國小藝術領域</title>
+  <meta name="description" content="新北市國民教育輔導團-國小藝術領域推動 SEL 社會情緒學習融入視覺藝術、音樂、表演藝術教學，提供依 CASEL 五大面向分類的教師建議引導語句與雷區避雷針。" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 頂部導覽列 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="回到頁首">
+        <span class="brand-emblem">
+          <img src="logo.png" alt="新北市國民教育輔導團-國小藝術領域 LOGO" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-org">新北市國民教育輔導團-國小藝術領域</span>
+          <span class="brand-sub">SEL 情緒教育融入藝術教學指南</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主導覽">
+        <a href="#matrix">5×3 快速矩陣</a>
+        <a href="#library">引導與雷區庫</a>
+        <a href="#framework">SEL 五大面向</a>
+        <a href="#practice">語句轉譯練習</a>
+      </nav>
+
+      <button type="button" class="pocket-trigger" id="openPocketBtn" aria-label="開啟我的備課口袋">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span class="pocket-trigger-label">備課口袋</span>
+        <span class="pocket-badge" id="pocketCount">0</span>
+      </button>
+    </div>
+
+    <!-- 手機與平板專屬快速導覽列（≤ 900px 顯示） -->
+    <nav class="mobile-nav" aria-label="行動版快速導覽">
+      <div class="container mobile-nav-inner">
+        <a href="#matrix">5×3 矩陣</a>
+        <a href="#library">語句與雷區</a>
+        <a href="#framework">SEL 五大面向</a>
+        <a href="#practice">語句轉譯練習</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 首屏 Hero -->
+    <section class="hero">
+      <div class="hero-wash hero-wash-visual" aria-hidden="true"></div>
+      <div class="hero-wash hero-wash-music" aria-hidden="true"></div>
+      <div class="hero-wash hero-wash-performing" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <img src="logo.png" alt="" class="eyebrow-logo" aria-hidden="true" />
+            新北市國民教育輔導團-國小藝術領域・實務參考
+          </div>
+          <h1 class="hero-title">
+            讓每一堂藝術課，<br />
+            成為接住情緒的溫柔場域
+          </h1>
+          <p class="hero-lead">
+            針對國小<strong>視覺藝術</strong>、<strong>音樂</strong>與<strong>表演藝術</strong>課堂實境，依據
+            <strong>SEL（社會情緒學習）五大核心面向</strong>，整理教師可直接運用的<strong>建議引導語句</strong>，並對照常見的<strong>課堂雷區語句與轉譯示範</strong>，陪伴老師用一句對的話，點亮孩子的美感與心理韌性。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#library" class="btn btn-primary" id="heroExploreBtn">
+              查找引導語句
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn-pitfall" id="heroPitfallBtn">
+              先看雷區避雷針
+            </button>
+            <a href="#practice" class="btn btn-ghost">
+              課堂語句轉譯練習
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="資源總覽">
+          <div class="hero-card-label">本指南收錄</div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num" id="statDomains">3</span>
+              <span class="stat-desc">藝術領域<br /><small>視覺・音樂・表演</small></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" id="statSel">5</span>
+              <span class="stat-desc">SEL 核心面向<br /><small>CASEL 五大架構</small></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" id="statRecommended">45</span>
+              <span class="stat-desc">建議引導語句<br /><small>附 SEL 解析與年段</small></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num stat-num-warn" id="statPitfalls">30</span>
+              <span class="stat-desc">雷區與轉譯示範<br /><small>避坑提醒＋改這樣說</small></span>
+            </div>
+          </div>
+          <div class="hero-tip">
+            <strong>溫馨備課小撇步：</strong>點擊語句旁的「收藏」圖示，即可整理成專屬的「備課口袋」，支援一鍵複製貼入教案或列印成 A4 備課單。
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3 × 5 快速定位矩陣 -->
+    <section class="section matrix-section" id="matrix">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">QUICK MATRIX</span>
+            <h2 class="section-title">藝術三領域 × SEL 五大面向快速定位</h2>
+          </div>
+          <p class="section-desc">點選任一交叉格，立即篩選該領域與情緒面向的建議引導語句與課堂雷區。</p>
+        </div>
+
+        <p class="matrix-scroll-hint" aria-hidden="true">← 左右滑動查看五大 SEL 面向（左側領域已固定） →</p>
+
+        <!-- 桌機與平板：5×3 交叉矩陣 -->
+        <div class="matrix-scroll">
+          <div class="matrix-grid" id="matrixGrid" role="grid" aria-label="藝術領域與SEL五大面向交叉矩陣">
+            <!-- JS 動態生成 -->
+          </div>
+        </div>
+
+        <!-- 手機專屬：領域分頁卡片檢視（免橫向捲動） -->
+        <div class="matrix-mobile" id="matrixMobile" aria-label="手機版藝術領域與SEL快速定位">
+          <!-- JS 動態生成 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 主資料庫與篩選器 -->
+    <section class="section library-section" id="library">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">TEACHING PROMPT LIBRARY</span>
+            <h2 class="section-title">教師引導語句與雷區避雷針</h2>
+          </div>
+          <div class="result-counter" id="resultCounter" aria-live="polite"></div>
+        </div>
+
+        <!-- 篩選控制面板 -->
+        <div class="filter-panel" role="region" aria-label="語句篩選工具">
+          <div class="filter-row">
+            <div class="filter-group">
+              <span class="filter-label">藝術領域</span>
+              <div class="pill-list" id="domainFilterList" role="group" aria-label="篩選藝術領域"></div>
+            </div>
+            <div class="filter-group filter-group-view">
+              <span class="filter-label">檢視模式</span>
+              <div class="segmented-control" id="viewModeControl" role="group" aria-label="切換檢視模式">
+                <button type="button" class="seg-btn active" data-mode="all">完整對照</button>
+                <button type="button" class="seg-btn" data-mode="recommended">僅建議語句</button>
+                <button type="button" class="seg-btn" data-mode="pitfall">僅雷區避雷針</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <div class="filter-group filter-group-full">
+              <span class="filter-label">SEL 五大面向</span>
+              <div class="pill-list" id="selFilterList" role="group" aria-label="篩選 SEL 面向"></div>
+            </div>
+          </div>
+
+          <div class="filter-row filter-row-search">
+            <div class="search-box">
+              <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="搜尋課堂情境或關鍵字（例如：畫壞、忘詞、直笛、變聲期、害羞、搶主角、抄襲…）"
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="grade-select-wrap">
+              <label for="gradeFilter" class="sr-only">適用年段</label>
+              <select id="gradeFilter" class="grade-select">
+                <option value="all">全部年段</option>
+                <option value="全學段">全學段適用</option>
+                <option value="低中年級">低中年級重點</option>
+                <option value="中高年級">中高年級重點</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn-reset" id="resetFiltersBtn">重設條件</button>
+          </div>
+        </div>
+
+        <!-- 選中特定 SEL 面向時的教學核心小提醒 -->
+        <div class="sel-spotlight" id="selSpotlight" hidden></div>
+
+        <!-- 語句呈現區 -->
+        <div id="libraryContent" class="library-content"></div>
+      </div>
+    </section>
+
+    <!-- SEL 五大面向理念導覽 -->
+    <section class="section framework-section" id="framework">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">CASEL 5 × ARTS EDUCATION</span>
+            <h2 class="section-title">SEL 五大核心面向與國小藝術教學連結</h2>
+          </div>
+          <p class="section-desc">
+            呼應十二年國教藝術領域「表現、鑑賞、實踐」核心素養，點選任一張面向卡片即可直接瀏覽對應引導語句。
+          </p>
+        </div>
+
+        <div class="framework-grid" id="frameworkGrid"></div>
+      </div>
+    </section>
+
+    <!-- 互動情境練習：課堂語句轉譯小測驗 -->
+    <section class="section practice-section" id="practice">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">CLASSROOM REFRAMING PRACTICE</span>
+            <h2 class="section-title">課堂語句轉譯練習：如果是你，怎麼說？</h2>
+          </div>
+          <p class="section-desc">
+            精選 6 個國小視覺、音樂、表演課真實兩難情境，適合教師自主體驗，也歡迎直接於輔導團研習共備投影討論。
+          </p>
+        </div>
+
+        <div class="quiz-shell" id="quizShell">
+          <!-- JS 動態渲染 -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <span class="footer-logo-wrap">
+            <img src="logo.png" alt="新北市國民教育輔導團-國小藝術領域 LOGO" class="footer-logo" />
+          </span>
+          <div>
+            <strong>新北市國民教育輔導團-國小藝術領域</strong>
+            <p>SEL 社會情緒學習融入視覺藝術、音樂、表演藝術教學實務參考指南</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-note">
+        <p>本網站語句係依 CASEL 社會情緒學習五大核心能力與國小藝術教學現場整理，建議教師依班級氛圍與學生特質彈性調整語氣。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 我的備課口袋（側邊抽屜） -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="pocket-drawer" id="pocketDrawer" aria-hidden="true" aria-labelledby="pocketTitle">
+    <div class="drawer-header">
+      <div>
+        <h2 id="pocketTitle">我的備課口袋</h2>
+        <p class="drawer-subtitle">已收藏的引導語句與課堂避雷提醒</p>
+      </div>
+      <button type="button" class="icon-btn" id="closePocketBtn" aria-label="關閉備課口袋">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-actions">
+      <button type="button" class="btn btn-primary btn-sm" id="copyAllPocketBtn">複製全部（教案用）</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="printPocketBtn">列印／存 PDF</button>
+      <button type="button" class="btn-text-danger" id="clearPocketBtn">清空</button>
+    </div>
+
+    <div class="drawer-body" id="pocketList"></div>
+  </aside>
+
+  <!-- 列印專用備課單區塊（平常隱藏，列印時顯示） -->
+  <section class="print-sheet" id="printSheet" aria-hidden="true"></section>
+
+  <!-- 輕提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
